@@ -5,7 +5,7 @@ Spring 2027 | Experimental repository for teacher-managed educational context.
 ## Repository organization
 
 - [Context construction](context-construction/MANIFEST.md): unapproved T01/T02 drafts and T03 validation report for teacher review.
-- [Course context](course-context/MANIFEST.md): student-facing distribution entry point. No approved T04 is currently available.
+- [Course context](course-context/MANIFEST.md): experimental context entry point. T04 v1.0-F03 is approved for public publication and simulated F03 use only.
 
 ## Maintenance and publication
 
@@ -17,4 +17,4 @@ Student Tutors must use the course-context manifest, not treat construction draf
 
 This repository is public, including construction drafts and Git history. Folders are organizational boundaries, not access controls. Do not add confidential teacher materials, restricted solutions, student records or personal learning data. Existing drafts contain sample outcomes and unresolved distribution questions; public suitability requires teacher review. Keep restricted sources and future restricted drafts in private authorized storage.
 
-This is not an approved course deployment. Repository organization does not establish educational approval.
+AP-02 (2026-12-14) authorizes only the disclosure-reviewed T04 v1.0-F03 derivative for public publication and simulated F03 use. The original teacher-facing T04 and final validation records are not published here. This is not an approved course deployment. Repository organization does not establish educational approval.
