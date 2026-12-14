@@ -1,0 +1,13 @@
+# OBJ2100 Educational Source Manifest
+
+Version 0.1 | 2026-12-14 | Spring 2027
+
+Teacher authorized public persistence for the ICC recovery experiment. Publication does not establish institutional approval or Tutor activation.
+
+| ID | Source | Status |
+|---|---|---|
+| OBJ-S01 | [Course Syllabus](OBJ2100-Course-Syllabus.md) | Draft revised syllabus; available |
+| OBJ-S02 | [Teacher Instructions](OBJ2100-Teacher-Instructions.md) | Draft educational intentions; available |
+| OBJ-S03 | OBJ2100_Course_Design_Spring_2027.pdf | Original PDF; upload pending |
+
+Retrieve sources from one pinned commit. Verify actual availability and completeness. Preserve original meaning, discrepancies and authority distinctions. Do not substitute earlier ICC artifacts for original sources. Markdown files preserve retrieved source text; original byte equivalence has not been independently established. The source package remains incomplete until the PDF is uploaded and verified.
